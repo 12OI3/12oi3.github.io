@@ -15,7 +15,7 @@ teaser: "/assets/images/articles/GameLog7/teaser.jpg"
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.1920x1080.jpg?t=1774423106)](https://store.steampowered.com/app/1384160/GUILTY_GEAR_STRIVE/)
 
-# I Love Character Themes in Fighting Games
+## I Love Character Themes in Fighting Games
 
 The maximum length of a fighting game match is usually 99 seconds × 3 rounds, plus some transition time—around 5 minutes total.
 However, due to the fast pace of fighting games, rounds can end extremely quickly.
@@ -55,7 +55,7 @@ If the game rarely gives players the chance to hear them fully, should we spend 
 
 That question was answered when I played Street Fighter 6.
 
-# A Unique Approach From Capcom
+## A Unique Approach From Capcom
 
 [![](https://www.streetfighter.com/6/assets/images/character/ed/ed_ss01.jpg)](https://www.streetfighter.com/6/character/ed)
 {.text-center}
@@ -78,7 +78,7 @@ In Street Fighter 6, character themes are broken into six sequences:
 
 As you might expect, the music is played dynamically during the fight.
 
-# How Music Becomes Dynamic in a Fight
+## How Music Becomes Dynamic in a Fight
 
 <b></b>
 <iframe width="1920" height="1080" src="https://www.youtube-nocookie.com/embed/S2NqEvaDrl8?controls=0" frameborder="0" allowfullscreen></iframe>
@@ -127,7 +127,7 @@ Tension builds with each round, and focus sharpens as players approach the final
 
 I highly recommend listening to the full tracks and comparing them to actual matches since every SF6 theme follows this structure.
 
-# I Think Dynamic/Adaptive Music Is Really Powerful.
+## I Think Dynamic/Adaptive Music Is Really Powerful.
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921570/ss_fe9f05cf35e6b4d561c5be76a8b93726ab6be517.1920x1080.jpg?t=1775027150)](https://store.steampowered.com/app/921570/OCTOPATH_TRAVELER/)
 

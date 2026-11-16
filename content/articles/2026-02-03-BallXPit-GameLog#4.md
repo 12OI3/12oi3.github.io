@@ -15,7 +15,7 @@ teaser: "/assets/images/articles/GameLog4/teaser.jpg"
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/a28844182780f12e79a6b8d5db69eb8677642440/ss_a28844182780f12e79a6b8d5db69eb8677642440.1920x1080.jpg?t=1769697489)](https://store.steampowered.com/app/2062430/BALL_x_PIT/)
 {.text-center}
-# Pit Does Not Stand for Pittsburgh
+## Pit Does Not Stand for Pittsburgh
 
 BALL X PIT is one of my favorite games of 2025, and I also think this game reflects an important question in today’s indie game industry. The game sold really well—as of 2/3, it has reached over 20k reviews with an “Overwhelmingly Positive” rating. But what elements actually make an indie game sell in 2025?
 
@@ -24,7 +24,7 @@ BALL X PIT is one of my favorite games of 2025, and I also think this game refle
 
 For context, BALL X PIT is a roguelike game about pinball. You control characters in a level, shooting bouncing balls that damage enemies on contact. But there is more depth beneath this simple premise.
 
-# Easy To Learn, Hard To Master
+## Easy To Learn, Hard To Master
 
 The first thing I noticed in BALL X PIT is that its mechanics embody a very successful design principle: easy to learn, hard to master. As more and more games are released every year, players have less time to decide whether to deeply commit to a game or just try it briefly. An easy-to-learn, hard-to-master design tends to hook players quickly while still providing long-term depth. To make my life easier, I’ll shorten this to **ELHM**.
 
@@ -42,7 +42,7 @@ The strategy layer is also ELHM. Players can equip up to four special balls duri
 
 This is a really interesting design. Managing to make both major aspects of the game ELHM is incredibly clever, and they support each other well. The strategies you choose affect how you execute the action gameplay, and how well you execute the action gameplay determines how effectively your strategy pays off. It’s a brilliant loop, and I think this is one of the main reasons BALL X PIT succeeded.
 
-# Constant Feedback and Abundant Content
+## Constant Feedback and Abundant Content
 
 There are two other things BALL X PIT does extremely well. First, it provides satisfying feedback at every timescale—seconds, minutes, hours, and even days. The visual feedback of numbers popping up and VFX when shooting balls and killing enemies is satisfying on a second-to-second basis. The fusion reactor that offers upgrade opportunities is exciting on a minute-to-minute scale. The synergies you discover and the bosses you defeat make you feel empowered hour by hour. The village system, which allows you to build your own village and gather resources, gives you longer-term goals over multiple play sessions. BALL X PIT constantly rewards the player at both micro and macro levels.
 
@@ -51,7 +51,7 @@ Another point worth mentioning is the sheer amount of content. As noted earlier,
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/dce6cf631cee30e209e4e4ef93eefe065690a3a0/ss_dce6cf631cee30e209e4e4ef93eefe065690a3a0.1920x1080.jpg?t=1769697489)](https://store.steampowered.com/app/2062430/BALL_x_PIT/)
 {.text-center}
 
-# What Made It Successful in 2025?
+## What Made It Successful in 2025?
 
 ELHM design, constant feedback, and abundant content are three factors that I believe made BALL X PIT successful. In fact, you can see these characteristics in many other successful indie games.
 

@@ -36,7 +36,7 @@ weird_roguelikes:
 :::gallery roguelikes half
 :::
 
-# In Case You Don’t Know What a Roguelike Is
+## In Case You Don’t Know What a Roguelike Is
 
 Roguelike games are booming.
 
@@ -56,7 +56,7 @@ However, should you make your game a roguelike?
 
 **DON’T.**
 
-# Forestrike Is a Roguelike
+## Forestrike Is a Roguelike
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2325920/ss_aec1ea6ab6ac22381054e61569d88d5214e453ac.1920x1080.jpg?t=1773936700)](https://store.steampowered.com/app/2325920/Forestrike/)
 {.text-center}
@@ -72,7 +72,7 @@ The one aspect where this game benefits from being a roguelike is its story. No 
 
 Despite that, I find the game less enjoyable because it is a roguelike.
 
-# Forestrike Doesn’t Need to Be a Roguelike
+## Forestrike Doesn’t Need to Be a Roguelike
 
 Beyond its narrative justification, the game doesn’t actually benefit from being a roguelike. Each run lets players learn martial arts randomly, and success depends on building strong synergies. At the same time, combat requires precise execution and mastery of enemy patterns, which you practice through “Foresight.” However, both the strategic and action aspects feel frustrating.
 
@@ -88,7 +88,7 @@ On the action side, the core idea of “Foresight” actually creates negative f
 
 In my view, Forestrike is a strong example of a game that shouldn’t be a roguelike but was made into one anyway. Its core mechanic could have been expressed much better in a different structure.
 
-# Should You Make a Roguelike Game?
+## Should You Make a Roguelike Game?
 
 Many developers misunderstand roguelikes. They assume that procedural generation and permadeath mean less work. You won’t need to design levels by hand, and infinite replayability comes for free.
 
@@ -119,7 +119,7 @@ Playtesting.
 
 As you might have guessed, playtesting is critical. Even small system changes can drastically affect the roguelike experience. This means making a roguelike often takes far more time than expected, even when you already expect it to take a lot of time.
 
-# Do or Do Not? Please Try First.
+## Do or Do Not? Please Try First.
 
 :::gallery weird_roguelikes half
 :::
@@ -146,7 +146,7 @@ That said, I’m not against roguelikes. When the structure truly supports the d
 
 If you have an innovative idea that might work as a roguelike, it’s always worth trying. Not only to see if it works, but also to avoid committing to a design that fundamentally doesn’t. Still, remember that the core is the most important part of the game. If the core is not fun, it still won't be fun after you add tons of skills, levels and enemies.
 
-# Final Thought
+## Final Thought
 
 Let’s say you have the time and money, and you want to make a roguelike. Before making that decision, ask yourself:
 

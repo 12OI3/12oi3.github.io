@@ -15,7 +15,7 @@ teaser: "/assets/images/articles/GameLog1/teaser.jpg"
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/ss_f64a1140651ff5af30eb63bb6e5b41753d00a98e.1920x1080.jpg?t=1764081491)](https://store.steampowered.com/app/1850570/DEATH_STRANDING_DIRECTORS_CUT/)
 {.text-center}
-# What Kind of Game Do You Want to Make?
+## What Kind of Game Do You Want to Make?
 
 As someone who aspires to become a game developer, I am often asked:
 "What kind of game do you want to make?"
@@ -31,7 +31,7 @@ Eventually, Death Stranding gave me the answer.
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/ss_4b6d7d010d1701b2b57bf8ef1b4975a04b3d632f.1920x1080.jpg?t=1764081491)](https://store.steampowered.com/app/1850570/DEATH_STRANDING_DIRECTORS_CUT/)
 {.text-center}
-# Death Stranding Is a Perfect Game
+## Death Stranding Is a Perfect Game
 
 I love Death Stranding.
 To this day, the only games I would unreservedly call masterpieces are Death Stranding and Outer Wilds.
@@ -57,7 +57,7 @@ Death Stranding did change my life.
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/ss_87653eb3d360766a994adccd82767b34961b37a5.1920x1080.jpg?t=1764081491)](https://store.steampowered.com/app/1850570/DEATH_STRANDING_DIRECTORS_CUT/)
 {.text-center}
-# Death Stranding Connected Me and Hideo Kojima
+## Death Stranding Connected Me and Hideo Kojima
 
 The impact of Death Stranding grew gradually over time.
 I first played it in 2022, then replayed the Director’s Cut in 2023.
@@ -87,7 +87,7 @@ Additionally, I’ll be studying at Carnegie Mellon University’s Entertainment
 
 Though I’m still scared about the future, I also feel a sense of strange excitement — since I’ve seen the infinite possibilities that connections can create.
 
-# I want to make a perfect game
+## I want to make a perfect game
 
 In an interview about early praise for Death Stranding 2, Hideo Kojima said this:
 "What I want to do is, if there are ten people, four people will say, 'I love it. I will never forget this for the rest of my life.'

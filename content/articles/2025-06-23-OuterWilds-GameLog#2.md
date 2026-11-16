@@ -14,7 +14,7 @@ teaser: "/assets/images/articles/GameLog2/teaser.jpg"
 ---
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1729097431)](https://store.steampowered.com/app/753640/Outer_Wilds/)
-# Spoiler Alert! This Is My Favorite Indie Game So Far.
+## Spoiler Alert! This Is My Favorite Indie Game So Far.
 
 I’ve played countless indie games, and choosing a favorite has always been difficult for me.
 I love Chrono Ark, TOEM, Cobalt Core, Disco Elysium—the list goes on.
@@ -25,7 +25,7 @@ Thus, if you have even the slightest interest in sci-fi, space, the unknown, sec
 I’d rather you not read this essay than spoil the game for you since you might want to try it someday.
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_fe4a6504c49efa6e7cb9ecda7aeddb6f7451a2cc.1920x1080.jpg?t=1729097431)](https://store.steampowered.com/app/753640/Outer_Wilds/)
-# The Best Space Adventure of My Life
+## The Best Space Adventure of My Life
 
 What I experienced in Outer Wilds was the most thrilling and surprising space adventure of my life.
 Since I started the game without knowing anything about it, playing it made me feel like a child exploring a dark room.
@@ -61,7 +61,7 @@ I touch the singularity, witness a new Big Bang, and become its first explorer.
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/ss_09f0fa8d9b8d7da1408cf4e03303d896cbd9be18.1920x1080.jpg?t=1729097431)](https://store.steampowered.com/app/753640/Outer_Wilds/)
 {.text-center}
-# A Connection to My Heart Of Curiosity
+## A Connection to My Heart Of Curiosity
 
 It’s all so improbable — yet it feels like fate.
 In this vast universe, the desire for knowledge connected people across time and space, leading me to the Eye of the Universe and the birth of a new one.

@@ -15,7 +15,7 @@ teaser: "/assets/images/articles/GameLog3/teaser.jpg"
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2179850/ss_61d8442fc974476e7d4f5d521cb61a577995315f.1920x1080.jpg?t=1753747411)](https://store.steampowered.com/app/2179850/Cobalt_Core/)
 {.text-center}
-# Cobalt Core, What Game Is It?
+## Cobalt Core, What Game Is It?
 
 Roguelike games are about randomness. Randomly generated levels, skills, enemies, and bosses. Everything is randomly generated, so players can have unique experiences in each run. I like the genre and have played tons of roguelike games (at least 60), but there are only a few that I truly love. If I have to pick some, I would say Chrono Ark and Cobalt Core. Both games share the same characteristic: they have an ending for an infinite-content genre.
 
@@ -23,7 +23,7 @@ I will mainly focus on Cobalt Core instead of Chrono Ark, since it does better i
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2179850/ss_72195592b11810ac9be63e505096678324717121.1920x1080.jpg?t=1753747411)](https://store.steampowered.com/app/2179850/Cobalt_Core/)
 {.text-center}
-# The Most Beautiful Ending
+## The Most Beautiful Ending
 
 Okay, I hope at this point you have either finished the game or don’t mind spoilers. I am going to briefly explain how the ending works in Cobalt Core. There are six main crew members in the game, and each crew member has three memories that you need to unlock. Every time you beat the game, you can choose to watch one memory. These memories are all about why the time loop happened and why the characters are trapped inside it. After you unlock all of them, you can play the future memory.
 
@@ -31,7 +31,7 @@ The future memory starts with cat.exe, the mysterious program that accompanies t
 
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2179850/ss_9accfa526e235a4a5ee331969f8a315cb67bb94f.1920x1080.jpg?t=1753747411)](https://store.steampowered.com/app/2179850/Cobalt_Core/)
 {.text-center}
-# Why Does the Ending Matter?
+## Why Does the Ending Matter?
 
 But why does an ending matter in a game that can be played infinitely? Based on my observation, there are two outcomes when players play a roguelike game with no ending. Either they beat it once and never open it again, or they really love the game and continue into endgame content like higher difficulties and achievements. It is sad that most players might only beat it once, even though there are still hundreds of strategies and synergies to discover.
 

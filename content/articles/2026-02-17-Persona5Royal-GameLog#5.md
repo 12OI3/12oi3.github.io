@@ -16,7 +16,7 @@ teaser: "/assets/images/articles/GameLog5/teaser.jpg"
 [![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/ss_38d09e40dd56df43a1bb083dc94e27cb1360b526.1920x1080.jpg?t=1763530018)](https://store.steampowered.com/app/1687950/Persona_5_Royal/)
 {.text-center}
 
-# JRPGs Need a Strong Hook at the Start
+## JRPGs Need a Strong Hook at the Start
 
 One of the biggest problems JRPGs face nowadays is how to keep players engaged until the “fun part” begins. I love the JRPG genre, but I also admit that many titles have a slow start. The first ten hours can feel like a drag. As players become more and more impatient, I believe modern JRPGs truly need a strong hook right at the beginning, a hook that makes players want to continue playing the game.
 
@@ -28,7 +28,7 @@ Here, I’ll briefly break down how ATLUS crafted the first ten minutes of Perso
 
 [Gameplay video here if you haven't played the game.](https://www.youtube.com/watch?v=tKvPxugqx1o)
 
-# A Walkthrough of Persona 5 Royal’s Opening
+## A Walkthrough of Persona 5 Royal’s Opening
 
 The game begins with an incredible cutscene: helicopters, a casino, tense music, security guards everywhere. Then you appear—a mysterious masked figure in a sharp suit carrying a briefcase. You are clearly a gentleman thief.
 
@@ -48,7 +48,7 @@ You parkour across the ceiling, only to encounter a group of enemies. Another cu
 
 You launch into a flashy combat sequence, and the battle begins.
 
-# Letting Players Glimpse the Best Parts of the Game
+## Letting Players Glimpse the Best Parts of the Game
 
 Within minutes, players experience many of the game’s highlights: stylish UI design, summoning abilities, turn-based combat mechanics, and flashy animations.
 
@@ -66,7 +66,7 @@ That alone is already a powerful gameplay hook. But that’s not what makes Pers
 
 And surprisingly—you get caught.
 
-# Leaving Questions in the Player’s Mind
+## Leaving Questions in the Player’s Mind
 
 That outcome is completely unexpected. In our imagination, a gentleman thief should be smooth and untouchable. Stylish. In control.
 
