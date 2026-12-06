@@ -10,7 +10,7 @@ comments: true
 featured: 0
 
 hook: |
-  ?
+  A 3D platformer game about exploring and assembling.
 
 skills:
   - "Technical Game Design"
