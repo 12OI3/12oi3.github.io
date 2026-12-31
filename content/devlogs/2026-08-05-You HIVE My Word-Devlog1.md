@@ -82,6 +82,32 @@ If you know me well, you know I use [Scriptable Functions Library](/project/2026
 As you can see, all the data is stored inside this spreadsheet.
 I can easily toggle settings and balance the numbers in it, then test them inside Unity without touching any lines of code.
 
+## Balancing
+
+I have referenced many incremental games during development, and I realized a recurring design principle that I call the 5 + 5 Rule.
+
+Basically, in an incremental game, you want players to experience a five-minute tempo:
+- For the first five minutes, players grind for upgrades, gradually experiencing a sense of struggle.
+- Then, players hit a power spike. For the next five minutes, they experience the satisfaction of easily accomplishing what was previously difficult.
+
+This cycle repeats throughout the game.
+
+One great example is [Shelldiver](https://store.steampowered.com/app/3862670/Shelldiver/), where you can clearly feel this five-minute tempo while playing.
+
+[![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3862670/5622ca3c164c0223672651ad1b1576d50479b766/ss_5622ca3c164c0223672651ad1b1576d50479b766.1920x1080.jpg?t=1781621554)](https://store.steampowered.com/app/3862670/Shelldiver/)
+
+The 5 + 5 Rule aligns well with Flow Theory, balancing challenge and player ability while maintaining an engaging gameplay rhythm.
+
+The great thing is that this rhythm can be controlled mathematically. In theory, by defining the ideal timing of each power spike, you can calculate the exact values needed at each point of progression.
+
+In my case, I use the following base formula:
+
+
+Factories × (1 + Multiplier1 + Slots!) × (1 + Multiplier2) × Speed
+
+
+I intentionally balance each power spike so that players become approximately four times as powerful as they were before, creating a recurring cycle of struggle, growth, and satisfaction.
+
 ## Player Logging Tool
 
 In order to start playtesting, I decided to create a tool to track the numbers, since incremental games are all about math.
@@ -90,7 +116,7 @@ In order to start playtesting, I decided to create a tool to track the numbers, 
 
 Unity automatically logs players' key progress and uploads it to the spreadsheet, so I can view it in graphs to see what is going on.
 
-In fact, this is a great tool for controlling the interest curve of the game. I can tweak the progression so that players have a power spike every five minutes.
+In fact, this is a great tool for controlling the interest curve of the game. I can tweak the progression so that players have a power spike every 5 + 5 minutes.
 
 ## Art Style and UI
 
